@@ -1,6 +1,7 @@
-# 🧘 Meditation & Mindfulness Assistant
+# 🧘 Meditation Assistant
 
-🔗 **Live Demo**: [https://meditation-assistant-dwehzuqwnepthlak8sz2jz.streamlit.app/](https://meditation-assistant-dwehzuqwnepthlak8sz2jz.streamlit.app/)
+* **Live Demo**: [Meditation Assistant](https://meditation-assistant-dwehzuqwnepthlak8sz2jz.streamlit.app/)
+* **Introducation**: [Meditation Assistant](https://buymeacoffee.com/qingning618/meditation-assistant)
 
 ---
 
@@ -30,4 +31,4 @@ A lightweight, focused, and elegant mindfulness and meditation tool built with *
 
 If you find my projects or tools helpful, feel free to buy me a coffee! Your support helps keep my open-source tools running and motivates me to build more.
 
-[![Buy me a lime](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20lime&emoji=🍋‍🟩&slug=qingning618&button_colour=40DCA5&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00)](https://buymeacoffee.com/qingning618/meditation-assistant)
+[![Buy me a lime](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20lime&emoji=🍋‍🟩&slug=qingning618&button_colour=40DCA5&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00)](https://buymeacoffee.com/qingning618)
